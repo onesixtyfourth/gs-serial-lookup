@@ -70,6 +70,24 @@ body {
     font-weight: 600;
 }
 
+.lookup .ledger,
+.lookup .source {
+    font-size: 0.9rem;
+    color: #555;
+}
+
+.lookup .ledger span,
+.lookup .source span {
+    font-weight: 600;
+}
+
+.lookup .source.corrected {
+    color: #7a4b00;
+    background: #fff6d6;
+    padding: 0.4rem 0.6rem;
+    border-radius: 0.25rem;
+}
+
 .valid.modified:not([type=checkbox]) {
     outline: 1px solid #26b050;
 }
