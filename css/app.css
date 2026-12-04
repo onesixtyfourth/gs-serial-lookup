@@ -62,6 +62,14 @@ body {
     color: #666;
 }
 
+.lookup .entry + .entry {
+    border-top: 1px solid #ddd;
+}
+
+.lookup .model span {
+    font-weight: 600;
+}
+
 .valid.modified:not([type=checkbox]) {
     outline: 1px solid #26b050;
 }
