@@ -88,6 +88,15 @@ body {
     border-radius: 0.25rem;
 }
 
+.lookup .suggest {
+    margin-top: 1rem;
+    font-size: 0.95rem;
+}
+
+.lookup a {
+    color: #1b4f72;
+}
+
 .valid.modified:not([type=checkbox]) {
     outline: 1px solid #26b050;
 }
